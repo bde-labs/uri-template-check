@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t . -v
+python3 -B -m uri_template_check mcp samples/mcp-clean.json
+python3 -B -m uri_template_check.cli expand 'resource:///{name:3}' --vars samples/vars.json
