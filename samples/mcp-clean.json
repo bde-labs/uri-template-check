@@ -1,0 +1,19 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "resourceTemplates": [
+      {
+        "uriTemplate": "notes://{folder}/{id}",
+        "name": "note",
+        "title": "Note",
+        "mimeType": "text/markdown"
+      },
+      {
+        "uriTemplate": "weather://forecast/{city}{?units,days}",
+        "name": "forecast",
+        "description": "Synthetic forecast resource"
+      }
+    ]
+  }
+}

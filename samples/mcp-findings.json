@@ -1,0 +1,24 @@
+{
+  "resourceTemplates": [
+    {
+      "uriTemplate": "file:///{+path}",
+      "name": "project-files"
+    },
+    {
+      "uriTemplate": "repo://{owner}/{name:0}",
+      "name": "repo-file"
+    },
+    {
+      "uriTemplate": "docs://{section}/{page}",
+      "title": "No name"
+    },
+    {
+      "uriTemplate": "file:///data/{user}/notes",
+      "name": "data-notes"
+    },
+    {
+      "uriTemplate": 42,
+      "name": "numeric"
+    }
+  ]
+}
