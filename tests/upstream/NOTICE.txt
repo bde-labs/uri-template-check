@@ -1,0 +1,12 @@
+The files spec-examples.json, extended-tests.json and negative-tests.json in
+this directory come from the uritemplate-test project:
+https://github.com/uri-templates/uritemplate-test
+commit 4171dac22aa67fc710b3f6df308a50bd08552986
+
+They are licensed under the Apache License, Version 2.0. The upstream license
+text is in APACHE-2.0-uritemplate-test.txt in this directory.
+
+Change: each file was re-serialized as printable ASCII JSON. Non-ASCII
+characters are written as \uXXXX escapes, every "#" that is followed by a
+digit is written as \u0023, and each test case is on one line. The parsed
+JSON data is unchanged.

@@ -1,0 +1,8 @@
+{
+  "name": "abcdef",
+  "path": "My%20File.txt",
+  "q": "!'()*",
+  "word": "caf\u00e9",
+  "list": ["red", "green", "blue"],
+  "keys": {"semi": ";", "dot": ".", "comma": ","}
+}
