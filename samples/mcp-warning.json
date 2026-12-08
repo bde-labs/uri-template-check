@@ -1,0 +1,9 @@
+{
+  "resourceTemplates": [
+    {
+      "uriTemplate": "file:///{+path}",
+      "name": "project-files",
+      "mimeType": "text/plain"
+    }
+  ]
+}
